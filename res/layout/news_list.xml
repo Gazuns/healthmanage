@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="horizontal"
+    android:layout_height="70dp">
+
+    <TextView
+        android:id="@+id/article_title"
+        android:layout_width="320dp"
+        android:layout_height="70dp"
+        android:textSize="18dp"
+        android:background="@color/white" />
+
+    <TextView
+        android:id="@+id/article_url"
+        android:layout_marginTop="0dp"
+        android:textSize="18dp"
+        android:layout_width="80dp"
+        android:layout_height="70dp"
+        android:autoLink="all|web"
+        android:background="@drawable/link"
+        android:text="跳转"
+        android:textColor="#07AAFF" />
+</LinearLayout>
