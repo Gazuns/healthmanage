@@ -1,0 +1,1 @@
+healthmanage is a mobile application designed to provide users with health management services. After registering and logging in, users can enjoy personalized health information, conveniently add health records to track their daily physical condition, and leverage advanced AI-powered features to receive more accurate health advice.
